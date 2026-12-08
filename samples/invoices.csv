@@ -1,0 +1,7 @@
+invoice_number,issue_date,due_date,seller_name,seller_email,client_name,client_email,currency,tax_rate,discount,item_description,quantity,unit_price
+INV-2026-1001,2026-12-01,2026-12-31,Northstar Labs LLC,billing@northstar.dev,Acme Robotics Inc.,ap@acmerobotics.io,USD,8.25,100.00,Platform Architecture Audit,12.5,180.00
+INV-2026-1001,2026-12-01,2026-12-31,Northstar Labs LLC,billing@northstar.dev,Acme Robotics Inc.,ap@acmerobotics.io,USD,8.25,100.00,Automated PDF Pipeline Setup,1,950.00
+INV-2026-1002,2026-12-03,2027-01-02,Northstar Labs LLC,billing@northstar.dev,Helios Energy Corp.,finance@heliosenergy.com,USD,6.50,0.00,Telemetry Ingestion Worker,3,249.99
+INV-2026-1002,2026-12-03,2027-01-02,Northstar Labs LLC,billing@northstar.dev,Helios Energy Corp.,finance@heliosenergy.com,USD,6.50,0.00,Observability Dashboard & Alerts,2,175.00
+INV-2026-1003,2026-12-05,2026-12-20,Northstar Labs LLC,billing@northstar.dev,Cobalt Retail Group,accounts@cobaltretail.co,EUR,20.00,50.00,Checkout Decimal Precision Refactor,8,125.00
+INV-2026-1003,2026-12-05,2026-12-20,Northstar Labs LLC,billing@northstar.dev,Cobalt Retail Group,accounts@cobaltretail.co,EUR,20.00,50.00,QA Regression Harness & Load Tests,4,110.00
